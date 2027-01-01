@@ -61,7 +61,7 @@ export default function Footer() {
             <div>
               <p className="font-serif-cn text-3xl font-black">小树工作室</p>
               <p className="font-serif-en mt-2 text-sm text-muted-foreground">
-                Xiaoshu Studio — est. 2026
+                Xiaoshu Studio — est. 2023
               </p>
               <p className="mt-6 max-w-xs text-sm leading-loose text-muted-foreground">
                 创新软件，自由创造。相信技术应该让生活更美好，致力于开发实用且有趣的软件产品。
