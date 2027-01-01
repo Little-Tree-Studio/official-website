@@ -45,7 +45,7 @@ const copy = {
     commercialTitle: '商业授权',
     commercial: '超出本许可范围的使用（商业分发、衍生品开发、AI 训练、大规模印刷等），请发送邮件至 studio@zsxiaoshu.cn，标题格式「[商业授权申请] + 项目名称」。授权生效后不得转授第三方。',
     backHome: '返回首页',
-    rights: '© 2026 小树工作室 Little Tree Studio. 保留所有权利',
+    rights: '© 2027 小树工作室 Little Tree Studio. 保留所有权利',
     footerSerif: 'Respect copyright, create together.',
     rules: [
       { ok: true, text: '在介绍小树工作室的第三方文章中展示（须用官网标准文件，不得变形、改色）' },
@@ -76,7 +76,7 @@ const copy = {
     commercialTitle: 'Commercial Licensing',
     commercial: 'For use beyond this license (commercial distribution, derivatives, AI training, large-scale printing, etc.), email studio@zsxiaoshu.cn with the subject “[Commercial License Request] + Project Name”. Licenses are non-transferable once granted.',
     backHome: 'Back to home',
-    rights: '© 2026 Little Tree Studio. All rights reserved.',
+    rights: '© 2027 Little Tree Studio. All rights reserved.',
     footerSerif: 'Respect copyright, create together.',
     rules: [
       { ok: true, text: 'Display in third-party articles about Little Tree Studio (must use official files; no distortion or recoloring)' },

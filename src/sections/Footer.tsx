@@ -138,7 +138,7 @@ export default function Footer() {
           </div>
 
           <div className="mt-16 flex flex-col items-center justify-between gap-3 border-t border-border pt-7 text-xs text-muted-foreground sm:flex-row">
-            <span>© 2026 小树工作室 Xiaoshu Studio. 保留所有权利</span>
+            <span>© 2027 小树工作室 Xiaoshu Studio. 保留所有权利</span>
             <span className="font-serif-en text-sm">Crafted freely, with care.</span>
           </div>
         </div>

@@ -588,7 +588,7 @@ export default function HomeEn() {
           </div>
           <div className="mt-14 flex flex-col items-start justify-between gap-3 border-t border-white/[0.08] pt-7 sm:flex-row sm:items-center">
             <span className={`${mono} text-[10px] uppercase tracking-[0.18em] text-white/30`}>
-              © 2026 Little Tree Studio — All rights reserved
+              © 2027 Little Tree Studio — All rights reserved
             </span>
             <Link
               to="/brand?lang=en"
